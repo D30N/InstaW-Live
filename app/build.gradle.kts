@@ -11,8 +11,8 @@ android {
         applicationId = "com.deon.followwidget.live"
         minSdk = 26
         targetSdk = 34
-        versionCode = 64
-        versionName = "1.2.3"
+        versionCode = 68
+        versionName = "1.2.7"
     }
 
     signingConfigs {

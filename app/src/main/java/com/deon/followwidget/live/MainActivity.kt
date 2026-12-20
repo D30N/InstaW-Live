@@ -866,7 +866,7 @@ class MainActivity : Activity() {
             gravity = Gravity.CENTER
             setOnClickListener {
                 startActivity(
-                    Intent(Intent.ACTION_VIEW, Uri.parse("https://deepakdeon.github.io"))
+                    Intent(Intent.ACTION_VIEW, Uri.parse("https://deepakdeon.in"))
                 )
             }
             layoutParams = LinearLayout.LayoutParams(
@@ -885,7 +885,11 @@ class MainActivity : Activity() {
                 ViewGroup.LayoutParams.WRAP_CONTENT
             ).apply { topMargin = dp(2); bottomMargin = dp(10) }
         })
+        root.addView(compactButton("Check for updates", false) {
+            UpdateCheck.check(this, manual = true)
+        })
 
         setContentView(scroll)
+        UpdateCheck.autoCheck(this)
     }
 }
